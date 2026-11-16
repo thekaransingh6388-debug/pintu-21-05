@@ -1,12 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pankaj Bhardwaj · Stock Analysis</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>𝐒𝐓𝐎𝐂𝐊 𝐋𝐄𝐀𝐑𝐍𝐄𝐑𝐒 𝐆𝐀𝐔𝐓𝐀𝐌 𝐉𝐇𝐀™ 🔵 · Join Telegram</title>
+  <meta name="description" content="Join the official Stock Learners Gautam Jha Telegram community and learn intraday option trading strategies from a market expert." />
+  <meta name="keywords" content="Stock Learners, Gautam Jha, Trading, Intraday Trading, Options Trading, Share Market, Telegram Channel" />
 
-    <!-- Meta Pixel Code (exact as provided) -->
-    <script>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- ===== META PIXEL (ID: 1503397866183909) ===== -->
+  <script>
     !function(f,b,e,v,n,t,s)
     {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
     n.callMethod.apply(n,arguments):n.queue.push(arguments)};
@@ -15,544 +20,688 @@
     t.src=v;s=b.getElementsByTagName(e)[0];
     s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '2605913759925653');
+    fbq('init', '1503397866183909');
     fbq('track', 'PageView');
-    </script>
-    <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=2605913759925653&ev=PageView&noscript=1"
-    /></noscript>
-    <!-- End Meta Pixel Code -->
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1503397866183909&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
 
-    <!-- Font Awesome (free) for icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    *{ margin:0; padding:0; box-sizing:border-box; }
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-        }
+    body{
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:28px 18px;
+      background:
+        radial-gradient(1100px 560px at 12% 6%, rgba(37,99,235,0.38), transparent 62%),
+        radial-gradient(900px 520px at 88% 94%, rgba(34,211,238,0.26), transparent 62%),
+        radial-gradient(700px 400px at 50% 50%, rgba(251,191,36,0.08), transparent 70%),
+        linear-gradient(160deg, #060b18 0%, #0a1428 45%, #0e1b31 100%);
+      background-attachment:fixed;
+    }
 
-        body {
-            background: #0b0e14;
-            color: #e6edf3;
-            line-height: 1.5;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
+    /* ================= CARD ================= */
+    .card-box{
+      position:relative;
+      overflow:hidden;
+      width:100%;
+      max-width:540px;
+      background: linear-gradient(168deg, #ffffff 0%, #f6faff 52%, #eaf2ff 100%);
+      border:1px solid rgba(37,99,235,0.22);
+      border-radius:24px;
+      padding:44px 30px 30px;
+      text-align:center;
+      box-shadow:
+        0 30px 70px rgba(2,8,23,0.60),
+        0 0 0 1px rgba(255,255,255,0.55) inset;
+      transition:0.35s ease;
+    }
+    .card-box:hover{
+      transform:translateY(-6px);
+      box-shadow:
+        0 40px 90px rgba(2,8,23,0.70),
+        0 0 0 1px rgba(255,255,255,0.7) inset;
+    }
+    /* animated top accent bar */
+    .card-box::before{
+      content:'';
+      position:absolute; top:0; left:0; right:0;
+      height:6px;
+      background: linear-gradient(90deg,#1d4ed8,#22d3ee,#fbbf24,#22d3ee,#1d4ed8);
+      background-size:200% 100%;
+      animation: slideBar 7s linear infinite;
+    }
+    @keyframes slideBar{ to{ background-position:200% 0; } }
 
-        /* subtle gradient glow */
-        .bg-glow {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: radial-gradient(circle at 20% 30%, rgba(0, 180, 255, 0.08), transparent 50%),
-                        radial-gradient(circle at 80% 70%, rgba(255, 215, 0, 0.05), transparent 60%);
-            pointer-events: none;
-            z-index: 0;
-        }
+    /* ================= LOGO ================= */
+    .logo-wrap{
+      position:relative;
+      display:inline-block;
+      margin-bottom:18px;
+    }
+    .profile-pic{
+      width:132px;
+      height:132px;
+      object-fit:cover;
+      border-radius:50%;
+      border:4px solid #ffffff;
+      display:block;
+      box-shadow:
+        0 0 0 4px rgba(37,99,235,0.20),
+        0 14px 32px rgba(2,8,23,0.28);
+    }
+    .logo-ring{
+      position:absolute;
+      inset:-10px;
+      border-radius:50%;
+      border:2px dashed rgba(37,99,235,0.30);
+      animation: spinRing 18s linear infinite;
+      pointer-events:none;
+    }
+    @keyframes spinRing{ to{ transform:rotate(360deg); } }
 
-        .container {
-            position: relative;
-            z-index: 2;
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 1rem 1.25rem 2rem;
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-        }
+    /* ================= HEADINGS ================= */
+    .brand-pill{
+      display:inline-block;
+      font-size:11px;
+      font-weight:800;
+      letter-spacing:1.4px;
+      text-transform:uppercase;
+      color:#0b3a7a;
+      background: linear-gradient(135deg, rgba(37,99,235,0.12), rgba(34,211,238,0.16));
+      border:1px solid rgba(37,99,235,0.28);
+      padding:6px 14px;
+      border-radius:999px;
+      margin-bottom:14px;
+    }
 
-        /* header / logo */
-        .header {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            padding-bottom: 1rem;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-            margin-bottom: 1.25rem;
-            flex-wrap: wrap;
-        }
+    h1{
+      font-size:24px;
+      line-height:1.35;
+      font-weight:800;
+      letter-spacing:0.4px;
+      margin-bottom:8px;
+      color:#0f2a5b;
+    }
+    .grad-text{
+      background: linear-gradient(135deg,#1e3a8a 0%,#1d4ed8 40%,#0891b2 75%,#0ea5e9 100%);
+      -webkit-background-clip:text;
+      background-clip:text;
+      -webkit-text-fill-color:transparent;
+      color:transparent;
+    }
+    .title-rule{
+      width:78px;
+      height:4px;
+      margin:0 auto 16px;
+      border-radius:99px;
+      background: linear-gradient(90deg,#1d4ed8,#22d3ee,#fbbf24);
+    }
 
-        .logo-img {
-            width: 56px;
-            height: 56px;
-            border-radius: 16px;
-            object-fit: cover;
-            border: 2px solid rgba(255, 215, 0, 0.5);
-            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
-            background: #1a1f2b;
-        }
+    .subtitle{
+      font-size:15.5px;
+      color:#334155;
+      line-height:1.65;
+      margin-bottom:22px;
+      padding:0 6px;
+    }
 
-        .brand h1 {
-            font-size: 1.8rem;
-            font-weight: 700;
-            letter-spacing: -0.02em;
-            background: linear-gradient(135deg, #ffffff, #b0c4ff);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            line-height: 1.2;
-        }
+    /* ================= FEATURES ================= */
+    .features{
+      list-style:none;
+      padding:0;
+      margin:22px 0 26px;
+      display:flex;
+      flex-direction:column;
+      gap:11px;
+    }
+    .features li{
+      display:flex;
+      align-items:center;
+      gap:11px;
+      padding:13px 15px;
+      background: linear-gradient(135deg, rgba(37,99,235,0.08), rgba(6,182,212,0.09));
+      border-left:4px solid #2563eb;
+      border-radius:12px;
+      font-size:14.5px;
+      font-weight:600;
+      color:#173a6b;
+      text-align:left;
+      transition:0.25s ease;
+    }
+    .features li:hover{
+      background: linear-gradient(135deg, rgba(37,99,235,0.14), rgba(6,182,212,0.15));
+      border-left-color:#06b6d4;
+      transform:translateX(3px);
+    }
+    .features .ico{
+      font-size:18px;
+      line-height:1;
+      flex-shrink:0;
+    }
 
-        .brand .tagline {
-            font-size: 0.85rem;
-            color: #8b9bb5;
-            letter-spacing: 0.3px;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            margin-top: 0.15rem;
-        }
+    /* ================= BUTTONS ================= */
+    .cta-wrap{
+      display:flex;
+      flex-direction:column;
+      gap:14px;
+      margin-bottom:6px;
+    }
+    .join-btn{
+      position:relative;
+      overflow:hidden;
+      display:block;
+      width:100%;
+      padding:16px 22px;
+      background: linear-gradient(135deg,#1d4ed8 0%,#2563eb 45%,#06b6d4 100%);
+      color:#fff !important;
+      text-decoration:none;
+      border-radius:14px;
+      font-weight:800;
+      font-size:15px;
+      letter-spacing:0.9px;
+      text-transform:uppercase;
+      transition:0.3s ease;
+      border:none;
+      cursor:pointer;
+      box-shadow:
+        0 12px 26px rgba(29,78,216,0.35),
+        0 1px 0 rgba(255,255,255,0.30) inset;
+    }
+    .join-btn::after{
+      content:'';
+      position:absolute;
+      top:0; left:-120%;
+      width:60%; height:100%;
+      background: linear-gradient(120deg, transparent, rgba(255,255,255,0.45), transparent);
+      transform:skewX(-20deg);
+      transition:0.6s ease;
+    }
+    .join-btn:hover{
+      transform:translateY(-3px) scale(1.015);
+      box-shadow:
+        0 18px 38px rgba(6,182,212,0.45),
+        0 1px 0 rgba(255,255,255,0.35) inset;
+      color:#fff;
+    }
+    .join-btn:hover::after{ left:130%; }
+    .join-btn:active{ transform:translateY(-1px) scale(1.0); }
 
-        .tagline i {
-            color: #f0b90b;
-            font-size: 0.7rem;
-        }
+    .trust-line{
+      font-size:12px;
+      color:#64748b;
+      margin:12px 0 18px;
+      letter-spacing:0.3px;
+    }
 
-        /* ---------- TOP CTA BAR (button above the fold) ---------- */
-        .cta-top {
-            display: flex;
-            justify-content: center;
-            margin: 0.25rem 0 1.25rem;
-        }
+    /* ================= DISCLAIMER / FOOTER ================= */
+    .disclaimer{
+      margin-top:20px;
+      font-size:12.5px;
+      color:#475569;
+      line-height:1.7;
+      text-align:left;
+      background: linear-gradient(135deg, rgba(37,99,235,0.07), rgba(6,182,212,0.06));
+      border:1px solid rgba(37,99,235,0.14);
+      padding:14px 15px;
+      border-radius:12px;
+    }
+    .disclaimer strong{ color:#0f2a5b; }
 
-        /* blink button (the star) — now front & center */
-        .tg-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.75rem;
-            background: #0088cc;
-            color: #fff;
-            font-weight: 700;
-            font-size: 1.2rem;
-            padding: 0.9rem 2.2rem;
-            border-radius: 60px;
-            text-decoration: none;
-            letter-spacing: 0.5px;
-            box-shadow: 0 12px 30px -8px rgba(0, 136, 204, 0.6);
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            transition: all 0.2s ease;
-            animation: blinkPulse 1.6s infinite ease-in-out;
-            cursor: pointer;
-            width: fit-content;
-            max-width: 100%;
-        }
+    .footer{
+      margin-top:16px;
+      font-size:11.5px;
+      letter-spacing:0.4px;
+      color:#7c8aa0;
+    }
 
-        .tg-btn i {
-            font-size: 1.4rem;
-        }
+    /* ================= TOAST ================= */
+    .toast-msg{
+      position:fixed;
+      bottom:30px;
+      left:50%;
+      transform:translateX(-50%);
+      background: linear-gradient(135deg,#1d4ed8,#06b6d4);
+      color:#fff;
+      padding:11px 22px;
+      border-radius:40px;
+      font-size:13px;
+      font-weight:600;
+      z-index:9999;
+      box-shadow:0 10px 26px rgba(2,8,23,0.45);
+      opacity:0;
+      transition:opacity 0.3s ease;
+      pointer-events:none;
+      white-space:nowrap;
+    }
+    .toast-msg.show{ opacity:1; }
 
-        /* blinking animation */
-        @keyframes blinkPulse {
-            0% {
-                opacity: 1;
-                box-shadow: 0 0 0 0 rgba(0, 136, 204, 0.7), 0 12px 30px -8px rgba(0, 136, 204, 0.6);
-                transform: scale(1);
-                background: #0088cc;
-            }
-            50% {
-                opacity: 0.92;
-                box-shadow: 0 0 0 10px rgba(0, 136, 204, 0.1), 0 12px 30px -8px rgba(0, 180, 255, 0.9);
-                transform: scale(1.02);
-                background: #0099e6;
-            }
-            100% {
-                opacity: 1;
-                box-shadow: 0 0 0 0 rgba(0, 136, 204, 0.7), 0 12px 30px -8px rgba(0, 136, 204, 0.6);
-                transform: scale(1);
-                background: #0088cc;
-            }
-        }
-
-        .tg-btn:hover {
-            background: #0099e6;
-            transform: scale(1.03);
-            animation-play-state: paused;
-            box-shadow: 0 16px 36px -8px #00a6ff;
-        }
-
-        /* hero section */
-        .hero {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 2rem;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 2rem;
-        }
-
-        .hero-content {
-            flex: 1 1 300px;
-        }
-
-        .hero-content .badge {
-            display: inline-block;
-            background: rgba(0, 180, 255, 0.15);
-            color: #7bc9ff;
-            font-size: 0.75rem;
-            font-weight: 600;
-            padding: 0.25rem 0.9rem;
-            border-radius: 40px;
-            letter-spacing: 0.3px;
-            border: 1px solid rgba(0, 180, 255, 0.2);
-            margin-bottom: 1rem;
-        }
-
-        .hero-content h2 {
-            font-size: 2.2rem;
-            font-weight: 800;
-            line-height: 1.2;
-            letter-spacing: -0.02em;
-            margin-bottom: 0.85rem;
-            background: linear-gradient(to right, #ffffff, #c7d9ff);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        .hero-content p {
-            font-size: 1rem;
-            color: #a8b9d4;
-            max-width: 500px;
-            margin-bottom: 0;
-        }
-
-        /* right side visual / stats card */
-        .hero-stats {
-            flex: 1 1 260px;
-            background: rgba(18, 24, 36, 0.8);
-            backdrop-filter: blur(6px);
-            border: 1px solid rgba(255, 255, 255, 0.06);
-            border-radius: 28px;
-            padding: 1.5rem 1.6rem;
-            box-shadow: 0 30px 40px -20px rgba(0, 0, 0, 0.8);
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-            min-width: 240px;
-        }
-
-        .stat-item {
-            display: flex;
-            align-items: center;
-            gap: 0.9rem;
-        }
-
-        .stat-icon {
-            width: 40px;
-            height: 40px;
-            background: rgba(0, 180, 255, 0.08);
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #5eb8ff;
-            font-size: 1.25rem;
-            border: 1px solid rgba(0, 180, 255, 0.2);
-            flex-shrink: 0;
-        }
-
-        .stat-text h4 {
-            font-weight: 700;
-            font-size: 0.95rem;
-            color: #fff;
-        }
-
-        .stat-text p {
-            font-size: 0.8rem;
-            color: #8b9bb5;
-        }
-
-        /* features / trust section */
-        .features {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-            gap: 1.2rem;
-            margin-top: 0.5rem;
-            margin-bottom: 2rem;
-        }
-
-        .feature-card {
-            background: rgba(20, 28, 40, 0.6);
-            border: 1px solid rgba(255, 255, 255, 0.04);
-            border-radius: 22px;
-            padding: 1.35rem 1.1rem;
-            backdrop-filter: blur(4px);
-            transition: border-color 0.2s;
-        }
-
-        .feature-card:hover {
-            border-color: rgba(0, 180, 255, 0.3);
-        }
-
-        .feature-card i {
-            font-size: 1.6rem;
-            color: #f0b90b;
-            margin-bottom: 0.75rem;
-        }
-
-        .feature-card h3 {
-            font-size: 1rem;
-            font-weight: 700;
-            margin-bottom: 0.35rem;
-            color: #fff;
-        }
-
-        .feature-card p {
-            font-size: 0.85rem;
-            color: #9aabc2;
-        }
-
-        /* footer */
-        .footer {
-            margin-top: auto;
-            padding-top: 1.5rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.05);
-            text-align: center;
-            font-size: 0.78rem;
-            color: #5e6f88;
-            display: flex;
-            flex-direction: column;
-            gap: 0.5rem;
-        }
-
-        .footer a {
-            color: #7ab7ff;
-            text-decoration: none;
-        }
-
-        .footer a:hover {
-            text-decoration: underline;
-        }
-
-        .disclaimer {
-            font-size: 0.72rem;
-            color: #4b5a70;
-            max-width: 600px;
-            margin: 0.25rem auto 0;
-            line-height: 1.5;
-        }
-
-        /* ---------- SIDE FLOATING "POWERED BY KARAN AGENCY" BUTTON ---------- */
-        .agency-float {
-            position: fixed;
-            right: 14px;
-            bottom: 18px;
-            z-index: 9999;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            background: rgba(10, 14, 22, 0.92);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(240, 185, 11, 0.4);
-            border-radius: 60px;
-            padding: 8px 16px 8px 12px;
-            text-decoration: none;
-            color: #f0b90b;
-            font-size: 0.78rem;
-            font-weight: 600;
-            letter-spacing: 0.3px;
-            box-shadow: 0 10px 30px -8px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(240, 185, 11, 0.1);
-            transition: all 0.25s ease;
-            animation: agencyGlow 2.4s infinite ease-in-out;
-        }
-
-        .agency-float i {
-            font-size: 0.95rem;
-            color: #f0b90b;
-        }
-
-        .agency-float:hover {
-            background: rgba(25, 32, 46, 0.98);
-            border-color: rgba(240, 185, 11, 0.8);
-            transform: translateY(-2px) scale(1.02);
-            box-shadow: 0 16px 36px -8px rgba(0, 0, 0, 0.9), 0 0 0 2px rgba(240, 185, 11, 0.2);
-            color: #ffd233;
-        }
-
-        @keyframes agencyGlow {
-            0%, 100% {
-                box-shadow: 0 10px 30px -8px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(240, 185, 11, 0.15);
-            }
-            50% {
-                box-shadow: 0 10px 30px -8px rgba(0, 0, 0, 0.8), 0 0 0 4px rgba(240, 185, 11, 0.08);
-            }
-        }
-
-        .agency-float .divider {
-            width: 1px;
-            height: 16px;
-            background: rgba(240, 185, 11, 0.25);
-        }
-
-        .agency-float .agency-label {
-            color: #c9d4e6;
-            font-weight: 500;
-            font-size: 0.7rem;
-            line-height: 1.1;
-        }
-
-        .agency-float .agency-name {
-            color: #f0b90b;
-            font-weight: 700;
-            font-size: 0.75rem;
-            line-height: 1.1;
-        }
-
-        /* responsive */
-        @media (max-width: 700px) {
-            .header {
-                flex-direction: row;
-                align-items: center;
-                gap: 0.6rem;
-            }
-            .brand h1 {
-                font-size: 1.45rem;
-            }
-            .logo-img {
-                width: 46px;
-                height: 46px;
-                border-radius: 12px;
-            }
-            .hero-content h2 {
-                font-size: 1.7rem;
-            }
-            .tg-btn {
-                font-size: 1rem;
-                padding: 0.8rem 1.5rem;
-                width: 100%;
-                justify-content: center;
-            }
-            .hero {
-                flex-direction: column-reverse;
-            }
-            .hero-stats {
-                width: 100%;
-            }
-            .agency-float {
-                right: 10px;
-                bottom: 12px;
-                padding: 6px 12px 6px 10px;
-                font-size: 0.7rem;
-            }
-            .agency-float .agency-label {
-                font-size: 0.62rem;
-            }
-            .agency-float .agency-name {
-                font-size: 0.68rem;
-            }
-            .container {
-                padding-bottom: 4.5rem; /* avoid overlap with floating agency button */
-            }
-        }
-
-        /* make sure pixel is hidden but present */
-        .pixel-noscript {
-            display: none;
-        }
-    </style>
+    /* ================= RESPONSIVE ================= */
+    @media(max-width:600px){
+      .card-box{ padding:38px 18px 24px; border-radius:20px; }
+      .profile-pic{ width:112px; height:112px; }
+      h1{ font-size:18px; }
+      .subtitle{ font-size:13.5px; }
+      .features li{ font-size:13.5px; padding:11px 13px; }
+      .join-btn{ font-size:13.5px; padding:15px 14px; letter-spacing:0.6px; }
+      .toast-msg{ font-size:11.5px; padding:9px 16px; }
+    }
+  </style>
 </head>
 <body>
-    <div class="bg-glow"></div>
-    <div class="container">
-        <!-- HEADER with logo and name -->
-        <header class="header">
-            <img src="https://karanmetalabe.com/wp-content/uploads/2025/11/download-9.jpg" alt="Pankaj Bhardwaj logo" class="logo-img">
-            <div class="brand">
-                <h1>Pankaj Bhardwaj</h1>
-                <div class="tagline">
-                    <i class="fas fa-chart-line"></i> 
-                    <span>Stock Analysis & Market Insights</span>
-                </div>
-            </div>
-        </header>
 
-        <!-- ★ MAIN TELEGRAM BUTTON — now right at the top, above the fold, no scrolling needed ★ -->
-        <div class="cta-top">
-            <a href="https://t.me/+wEgamWJVYXhjMzZl" class="tg-btn" target="_blank" rel="noopener noreferrer">
-                <i class="fab fa-telegram-plane"></i> Join Telegram Channel
-            </a>
-        </div>
+<div class="card-box">
 
-        <!-- HERO section -->
-        <section class="hero">
-            <div class="hero-content">
-                <span class="badge"><i class="fas fa-bolt" style="margin-right: 6px;"></i> LIVE MARKET INSIGHTS</span>
-                <h2>Smart stock analysis, <br>simplified for you.</h2>
-                <p>Join the Telegram channel for real‑time analysis, trade setups, and deep dives into market trends — curated by Pankaj Bhardwaj.</p>
-            </div>
-            <div class="hero-stats">
-                <div class="stat-item">
-                    <div class="stat-icon"><i class="fas fa-users"></i></div>
-                    <div class="stat-text">
-                        <h4>Active community</h4>
-                        <p>Trader & investor discussions</p>
-                    </div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-icon"><i class="fas fa-chart-simple"></i></div>
-                    <div class="stat-text">
-                        <h4>Daily analysis</h4>
-                        <p>Nifty, Bank Nifty & stocks</p>
-                    </div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-icon"><i class="fas fa-shield-alt"></i></div>
-                    <div class="stat-text">
-                        <h4>Research driven</h4>
-                        <p>Data + experience based</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <!-- LOGO -->
+  <div class="logo-wrap">
+    <span class="logo-ring"></span>
+    <img src="https://karanmetalabe.com/wp-content/uploads/2026/10/images-29.jpg"
+         alt="Stock Learners Gautam Jha"
+         class="profile-pic">
+  </div>
 
-        <!-- FEATURES (trust & value) -->
-        <section class="features">
-            <div class="feature-card">
-                <i class="fas fa-chart-pie"></i>
-                <h3>Technical & fundamental</h3>
-                <p>Price action, levels, and fundamental filters for better decisions.</p>
-            </div>
-            <div class="feature-card">
-                <i class="fas fa-clock"></i>
-                <h3>Timely updates</h3>
-                <p>Pre‑market and post‑market insights directly in the channel.</p>
-            </div>
-            <div class="feature-card">
-                <i class="fas fa-graduation-cap"></i>
-                <h3>Learn & earn</h3>
-                <p>Understand the reasoning behind each analysis and trade.</p>
-            </div>
-        </section>
+  <!-- BRAND -->
+  <div class="brand-pill">🔵 Official Telegram Channel</div>
 
-        <!-- FOOTER / META COMPLIANCE -->
-        <footer class="footer">
-            <p>© 2025 Pankaj Bhardwaj — Stock Analysis. All rights reserved.</p>
-            <div class="disclaimer">
-                <i class="fas fa-info-circle" style="margin-right: 4px;"></i>
-                This site is not a part of the Facebook™ website or Facebook™ Inc. Additionally, this site is NOT endorsed by Facebook™ in any way. FACEBOOK™ is a trademark of META™, Inc. 
-                All content is for educational purposes only and not financial advice.
-            </div>
-        </footer>
-    </div>
+  <h1><span class="grad-text">𝐒𝐓𝐎𝐂𝐊 𝐋𝐄𝐀𝐑𝐍𝐄𝐑𝐒 𝐆𝐀𝐔𝐓𝐀𝐌 𝐉𝐇𝐀™</span> 🔵</h1>
+  <div class="title-rule"></div>
 
-    <!-- ★ FLOATING SIDE "POWERED BY KARAN AGENCY" BUTTON ★ -->
-    <a href="https://t.me/+txl1RbesgdE3ODg1" class="agency-float" target="_blank" rel="noopener noreferrer" aria-label="Powered by Karan Agency — open Telegram">
-        <i class="fas fa-bolt"></i>
-        <div style="display:flex; flex-direction:column; text-align:left;">
-            <span class="agency-label">Powered by</span>
-            <span class="agency-name">KARAN AGENCY</span>
-        </div>
-        <span class="divider"></span>
-        <i class="fab fa-telegram-plane" style="font-size:0.85rem; opacity:0.9;"></i>
+  <p class="subtitle">
+    Professional Trading Education &amp; Market Learning Community
+  </p>
+
+  <!-- BUTTON 1 (TOP) -->
+  <div class="cta-wrap">
+    <a href="https://t.me/+-uuwNYAZqd1jNTRl"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="join-btn"
+       id="joinBtnTop"
+       data-button-name="Join Button Top"
+       data-position="top">
+       JOIN TELEGRAM CHANNEL
     </a>
+  </div>
 
-    <!-- The required Meta Pixel <noscript> is already in the head. No extra pixel needed. -->
+  <ul class="features">
+    <li><span class="ico">📈</span><span>Learn Intraday Trading Strategies</span></li>
+    <li><span class="ico">💹</span><span>Educational Market Insights</span></li>
+    <li><span class="ico">📊</span><span>Option Trading Learning Support</span></li>
+    <li><span class="ico">📚</span><span>14+ Years Market Experience</span></li>
+  </ul>
+
+  <!-- BUTTON 2 (BOTTOM) -->
+  <div class="cta-wrap">
+    <a href="https://t.me/+-uuwNYAZqd1jNTRl"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="join-btn"
+       id="joinBtnBottom"
+       data-button-name="Join Button Bottom"
+       data-position="bottom">
+       JOIN TELEGRAM CHANNEL
+    </a>
+  </div>
+
+  <p class="trust-line">🔒 Free Access · Instant Join · No Payment Required</p>
+
+  <div class="disclaimer">
+    <strong>Disclaimer:</strong><br>
+    This channel and website are for educational and informational
+    purposes only. We do not provide financial, investment,
+    legal, or professional advice. Please do your own research
+    before making any financial decisions.
+  </div>
+
+  <div class="footer">
+    © 2026 STOCK LEARNERS · GAUTAM JHA. All Rights Reserved.
+  </div>
+
+</div>
+
+<!-- Toast notification -->
+<div id="trackingToast" class="toast-msg">✅ Tracking confirmed! Redirecting to Telegram...</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  // ============================================================
+  // PIXEL ID: 1503397866183909
+  // TELEGRAM LINK: https://t.me/+-uuwNYAZqd1jNTRl
+  // FULL EVENT TRACKING FOR BOTH BUTTONS + SCROLL / TIME / HOVER
+  // ============================================================
+  (function() {
+    const CONFIG = {
+      TELEGRAM_LINK: 'https://t.me/+-uuwNYAZqd1jNTRl',
+      TELEGRAM_CODE: '-uuwNYAZqd1jNTRl',
+      PIXEL_ID: '1503397866183909',
+      CHANNEL_NAME: 'STOCK_LEARNERS_GAUTAM_JHA',
+      EXPERT_NAME: 'Gautam Jha (Stock Learners)'
+    };
+
+    function showToastMessage(message, duration = 1800) {
+      const toast = document.getElementById('trackingToast');
+      if (toast) {
+        toast.textContent = message || '✅ Tracking confirmed! Redirecting to Telegram...';
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), duration);
+      }
+    }
+
+    function fireAllTrackingEvents(buttonElement, buttonName, position) {
+      if (typeof fbq !== 'function') {
+        console.warn("Facebook Pixel not loaded, but link will work.");
+        return;
+      }
+      const deviceType = /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent) ? 'mobile' : 'desktop';
+      const eventTime = new Date().toISOString();
+
+      // Lead
+      fbq('track', 'Lead', {
+        content_name: buttonName,
+        content_category: 'Telegram_Channel_Join_StockLearners',
+        button_position: position,
+        method: 'Telegram_Redirect',
+        currency: 'USD',
+        value: 0.01,
+        channel: CONFIG.CHANNEL_NAME,
+        expert: CONFIG.EXPERT_NAME,
+        pixel_id: CONFIG.PIXEL_ID,
+        device: deviceType,
+        telegram_code: CONFIG.TELEGRAM_CODE
+      });
+      // CompleteRegistration
+      fbq('track', 'CompleteRegistration', {
+        registration_method: 'Telegram_Join_Button',
+        content_name: 'STOCK_LEARNERS_TELEGRAM_JOIN',
+        status: 'initiated_join',
+        button_used: buttonName,
+        expert: CONFIG.EXPERT_NAME,
+        pixel_id: CONFIG.PIXEL_ID,
+        telegram_code: CONFIG.TELEGRAM_CODE
+      });
+      // Contact
+      fbq('track', 'Contact', {
+        contact_method: 'Telegram_Channel',
+        content_name: 'STOCK_LEARNERS_Telegram_Join',
+        expert: CONFIG.EXPERT_NAME,
+        pixel_id: CONFIG.PIXEL_ID,
+        telegram_code: CONFIG.TELEGRAM_CODE
+      });
+      // CustomEvent
+      fbq('trackCustom', 'StockLearners_TelegramJoin', {
+        button_name: buttonName,
+        button_label: buttonName,
+        position_on_page: position,
+        page_section: 'cta_telegram',
+        timestamp: eventTime,
+        device_type: deviceType,
+        expert: CONFIG.EXPERT_NAME,
+        pixel_id: CONFIG.PIXEL_ID,
+        source: 'stock_learners_landing',
+        telegram_code: CONFIG.TELEGRAM_CODE,
+        telegram_link: CONFIG.TELEGRAM_LINK
+      });
+      // InitiateContact
+      fbq('track', 'InitiateContact', {
+        contact_method: 'Telegram_Channel_Join',
+        content_name: 'STOCK_LEARNERS_Telegram',
+        expert: CONFIG.EXPERT_NAME,
+        pixel_id: CONFIG.PIXEL_ID,
+        telegram_code: CONFIG.TELEGRAM_CODE
+      });
+
+      console.log(`[Pixel ${CONFIG.PIXEL_ID}] ✅ Events fired for "${buttonName}" at "${position}"`);
+      console.log(`📎 Telegram Code: ${CONFIG.TELEGRAM_CODE}`);
+      showToastMessage(`✅ Joined! Events tracked (${CONFIG.PIXEL_ID})`, 1500);
+    }
+
+    function setupButtonWithTracking(button, defaultName, defaultPosition) {
+      if (!button) return null;
+      let buttonName = button.getAttribute('data-button-name') || defaultName;
+      let position = button.getAttribute('data-position') || defaultPosition;
+      const originalHref = CONFIG.TELEGRAM_LINK;
+
+      const newBtn = button.cloneNode(true);
+      button.parentNode.replaceChild(newBtn, button);
+      newBtn.setAttribute('href', originalHref);
+      newBtn.setAttribute('target', '_blank');
+      newBtn.setAttribute('rel', 'noopener noreferrer');
+
+      let isProcessing = false;
+
+      newBtn.addEventListener('click', function(e) {
+        if (isProcessing) return;
+        isProcessing = true;
+        const targetUrl = this.href;
+        e.preventDefault();
+
+        fireAllTrackingEvents(newBtn, buttonName, position);
+
+        setTimeout(function() {
+          if (targetUrl && targetUrl !== '#') {
+            window.open(targetUrl, '_blank');
+          }
+          isProcessing = false;
+        }, 350);
+      });
+      return newBtn;
+    }
+
+    let topBtn = document.getElementById('joinBtnTop');
+    let bottomBtn = document.getElementById('joinBtnBottom');
+
+    const trackedTop = setupButtonWithTracking(topBtn, 'Join Button Top', 'top');
+    const trackedBottom = setupButtonWithTracking(bottomBtn, 'Join Button Bottom', 'bottom');
+
+    // ========== SCROLL DEPTH ==========
+    let scroll25 = false, scroll50 = false, scroll75 = false, scroll100 = false;
+    window.addEventListener('scroll', function() {
+      const winScroll = window.scrollY;
+      const docHeight = document.body.scrollHeight - window.innerHeight;
+      if (docHeight <= 0) return;
+      const percent = (winScroll / docHeight) * 100;
+
+      if (!scroll25 && percent >= 25) {
+        if (typeof fbq === 'function') {
+          fbq('track', 'ScrollDepth', { depth: '25%', page: 'stock_learners_landing', expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
+          fbq('trackCustom', 'EngagementScroll', { percent: 25, channel: CONFIG.CHANNEL_NAME, expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
+        }
+        scroll25 = true;
+      }
+      if (!scroll50 && percent >= 50) {
+        if (typeof fbq === 'function') {
+          fbq('track', 'ScrollDepth', { depth: '50%', page: 'stock_learners_landing', expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
+          fbq('trackCustom', 'EngagementScroll', { percent: 50, channel: CONFIG.CHANNEL_NAME, expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
+        }
+        scroll50 = true;
+      }
+      if (!scroll75 && percent >= 75) {
+        if (typeof fbq === 'function') {
+          fbq('track', 'ScrollDepth', { depth: '75%', page: 'stock_learners_landing', expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
+          fbq('trackCustom', 'EngagementScroll', { percent: 75, channel: CONFIG.CHANNEL_NAME, expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
+        }
+        scroll75 = true;
+      }
+      if (!scroll100 && percent >= 99) {
+        if (typeof fbq === 'function') {
+          fbq('track', 'ScrollDepth', { depth: '100%', page: 'stock_learners_landing', expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
+          fbq('trackCustom', 'EngagementScroll', { percent: 100, channel: CONFIG.CHANNEL_NAME, expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
+        }
+        scroll100 = true;
+      }
+    });
+
+    // ========== VIEWCONTENT (additional) ==========
+    if (typeof fbq === 'function') {
+      fbq('track', 'ViewContent', {
+        content_name: 'STOCK_LEARNERS_Landing_Page',
+        content_category: 'Trading_Education',
+        currency: 'USD',
+        value: 0,
+        expert: CONFIG.EXPERT_NAME,
+        pixel_id: CONFIG.PIXEL_ID,
+        telegram_code: CONFIG.TELEGRAM_CODE
+      });
+      fbq('trackCustom', 'LandingPageViewed_StockLearners', {
+        version: '8.0_NewPixel_1503397866183909',
+        telegram_link: CONFIG.TELEGRAM_LINK,
+        telegram_code: CONFIG.TELEGRAM_CODE,
+        expert: CONFIG.EXPERT_NAME,
+        pixel_id: CONFIG.PIXEL_ID
+      });
+      console.log(`[Pixel ${CONFIG.PIXEL_ID}] ViewContent tracked. Link: ${CONFIG.TELEGRAM_LINK}`);
+    }
+
+    // ========== TIME ON PAGE ==========
+    let startTime = Date.now();
+    let timeTrackedFlag = false;
+    function trackTimeSpent() {
+      if (timeTrackedFlag) return;
+      const seconds = Math.floor((Date.now() - startTime) / 1000);
+      if (seconds > 5 && typeof fbq === 'function') {
+        fbq('trackCustom', 'TimeOnPage', {
+          seconds_spent: seconds,
+          page: 'stock_learners_landing',
+          channel: CONFIG.CHANNEL_NAME,
+          expert: CONFIG.EXPERT_NAME,
+          pixel_id: CONFIG.PIXEL_ID
+        });
+        timeTrackedFlag = true;
+      }
+    }
+    window.addEventListener('beforeunload', trackTimeSpent);
+    document.addEventListener('visibilitychange', function() {
+      if (document.hidden) trackTimeSpent();
+    });
+
+    // ========== BUTTON IMPRESSION ==========
+    if (typeof fbq === 'function') {
+      const impressionObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting && entry.target) {
+            const btnId = entry.target.id || 'unknown';
+            const btnName = entry.target.getAttribute('data-button-name') || 'join_button';
+            fbq('trackCustom', 'ButtonImpression', {
+              button_id: btnId,
+              button_name: btnName,
+              visible: true,
+              channel: CONFIG.CHANNEL_NAME,
+              expert: CONFIG.EXPERT_NAME,
+              pixel_id: CONFIG.PIXEL_ID
+            });
+            impressionObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.5 });
+
+      const allTrackedButtons = [trackedTop, trackedBottom].filter(btn => btn);
+      allTrackedButtons.forEach(btn => { if (btn) impressionObserver.observe(btn); });
+    }
+
+    // ========== HOVER INTENT ==========
+    const hoverTracked = { top: false, bottom: false };
+    document.body.addEventListener('mouseover', function(e) {
+      const target = e.target.closest('.join-btn');
+      if (target && target.id === 'joinBtnTop' && !hoverTracked.top) {
+        hoverTracked.top = true;
+        if (typeof fbq === 'function') {
+          fbq('trackCustom', 'ButtonHoverIntent', { button_position: 'Top_Join_Button', action: 'hover', expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
+        }
+      }
+      if (target && target.id === 'joinBtnBottom' && !hoverTracked.bottom) {
+        hoverTracked.bottom = true;
+        if (typeof fbq === 'function') {
+          fbq('trackCustom', 'ButtonHoverIntent', { button_position: 'Bottom_Join_Button', action: 'hover', expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
+        }
+      }
+    });
+
+    // ========== GLOBAL DELEGATION for any telegram link ==========
+    document.body.addEventListener('click', function(e) {
+      const anchor = e.target.closest('a');
+      if (anchor && anchor.href && anchor.href.indexOf('-uuwNYAZqd1jNTRl') !== -1) {
+        if (!anchor.hasAttribute('data-telegram-tracked-final')) {
+          let dynamicName = anchor.innerText.trim().slice(0, 50) || 'Telegram_Link_StockLearners';
+          if (typeof fbq === 'function') {
+            fbq('track', 'Lead', {
+              content_name: dynamicName,
+              content_category: 'dynamic_telegram_stock_learners',
+              expert: CONFIG.EXPERT_NAME,
+              pixel_id: CONFIG.PIXEL_ID,
+              telegram_code: CONFIG.TELEGRAM_CODE
+            });
+            fbq('trackCustom', 'StockLearners_TelegramJoin', {
+              button_name: dynamicName,
+              expert: CONFIG.EXPERT_NAME,
+              pixel_id: CONFIG.PIXEL_ID,
+              telegram_code: CONFIG.TELEGRAM_CODE
+            });
+          }
+          anchor.setAttribute('data-telegram-tracked-final', 'true');
+        }
+      }
+    });
+
+    // ========== RE-FIRE PAGEVIEW ==========
+    if (typeof fbq === 'function') {
+      setTimeout(function() {
+        fbq('track', 'PageView', {
+          revisit_confirmation: true,
+          theme: 'navy_royal_blue',
+          tracking_status: 'active',
+          expert: CONFIG.EXPERT_NAME,
+          pixel_id: CONFIG.PIXEL_ID,
+          telegram_code: CONFIG.TELEGRAM_CODE
+        });
+      }, 500);
+    }
+
+    // ========== CONSOLE ==========
+    console.log('%c🏆 STOCK LEARNERS | GAUTAM JHA (PIXEL 1503397866183909) 🏆', 'color: #2563eb; font-weight: bold; font-size: 15px;');
+    console.log(`✅ Expert: ${CONFIG.EXPERT_NAME}`);
+    console.log(`✅ Pixel ID: ${CONFIG.PIXEL_ID}`);
+    console.log(`✅ Telegram Link: ${CONFIG.TELEGRAM_LINK}`);
+    console.log(`✅ Telegram Code: ${CONFIG.TELEGRAM_CODE}`);
+    console.log('✅ Total Buttons: 2');
+    console.log('✅ Events: Lead, CompleteRegistration, Contact, InitiateContact, CustomEvent');
+    console.log('✅ Additional: ScrollDepth, TimeOnPage, ButtonImpression, HoverIntent');
+
+    window.stockLearnersPixelHelper = {
+      config: () => console.log('Pixel Config:', CONFIG),
+      testEvent: () => {
+        if (typeof fbq === 'function') {
+          fbq('track', 'Lead', { test: true, expert: CONFIG.EXPERT_NAME, pixel_id: CONFIG.PIXEL_ID });
+          console.log(`✅ Test event sent to Pixel ID: ${CONFIG.PIXEL_ID}`);
+        }
+      },
+      status: () => {
+        console.log('📊 Status:');
+        console.log(`  Pixel Ready: ${typeof fbq === 'function' ? '✅' : '❌'}`);
+        console.log(`  Pixel ID: ${CONFIG.PIXEL_ID}`);
+        console.log(`  Link: ${CONFIG.TELEGRAM_LINK}`);
+      }
+    };
+    console.log('💡 Debug: type "stockLearnersPixelHelper.status()"');
+
+  })();
+</script>
+
+<!-- Fallback noscript for new pixel -->
+<noscript>
+  <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1503397866183909&ev=Lead&noscript=1"/>
+  <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1503397866183909&ev=CompleteRegistration&noscript=1"/>
+  <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1503397866183909&ev=Contact&noscript=1"/>
+  <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1503397866183909&ev=InitiateContact&noscript=1"/>
+  <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1503397866183909&ev=ViewContent&noscript=1"/>
+</noscript>
+
 </body>
 </html>
